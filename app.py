@@ -24,7 +24,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-GROQ_API_KEY = st.secrets.get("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", "")
+GROQ_API_KEY = st.secrets.get("GROQ_API_KEY", "")
 
 SYSTEM_PROMPT = """You are a fair, balanced evaluator for a Nepali company's weekly team meeting "good news" check-in. If someone does not share genuine good news, they pay a NPR 50 penalty.
 
